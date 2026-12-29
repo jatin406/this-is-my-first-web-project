@@ -1,5 +1,6 @@
 import os
 
+#this code is usefull
 print(os.listdir())
 
-print(os.getchw())
+print(os.listcwd())
